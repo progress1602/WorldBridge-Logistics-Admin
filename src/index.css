@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #FF6321;
+  --color-bg-base: #F8F9FA;
+  --color-bg-dark: #020617; /* Deeper slate for sharper look */
+}
+
+body {
+  @apply bg-bg-base text-slate-800 transition-colors duration-300 antialiased;
+}
+
+.dark body {
+  @apply bg-bg-dark text-slate-100;
+}
+
+/* Base sharpness overrides */
+.dark .bg-white {
+  @apply bg-slate-900 border-slate-800!;
+}
+
+.dark .bg-slate-50 {
+  @apply bg-slate-950!;
+}
+
+.dark .bg-slate-100 {
+  @apply bg-slate-900 border-slate-800!;
+}
+
+.dark .text-slate-800,
+.dark .text-slate-900 {
+  @apply text-slate-100!;
+}
+
+.dark .text-slate-700 {
+  @apply text-slate-200!;
+}
+
+.dark .text-slate-600 {
+  @apply text-slate-300!;
+}
+
+.dark .text-slate-500 {
+  @apply text-slate-400!;
+}
+
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-50,
+.dark .border-gray-50,
+.dark .border-gray-100 {
+  @apply border-slate-800!;
+}
+
+.dark .shadow-sm, .dark .shadow-md, .dark .shadow-lg {
+  @apply shadow-none!;
+}
+
+.dark .shadow-xl, .dark .shadow-2xl {
+  @apply shadow-black/40!;
+}
+
+/* Animation utilities */
+.transition-all-300 {
+  @apply transition-all duration-300;
+}

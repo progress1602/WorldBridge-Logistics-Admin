@@ -1,0 +1,6 @@
+{
+  "name": "Global Logistics Admin Panel",
+  "description": "A comprehensive shipment and logistics management system with role-based access for super admins and sub-admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
